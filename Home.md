@@ -3,4 +3,4 @@
 Hola mundo
 
 ### para mayor informacio escribame aqui
-[aqui](https://docs.github.com/es/issues/tracking-your-work-with-issues/about-issues)
+
